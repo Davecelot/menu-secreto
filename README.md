@@ -29,6 +29,10 @@ npx playwright install chromium
 npm test
 ```
 
+`npm ci` usa `package-lock.json` y no ejecuta scripts de ciclo de vida de las
+dependencias (`ignore-scripts=true`). Por eso Chromium se instala en el paso
+explícito de Playwright.
+
 Si Chromium ya está instalado, se puede usar `CHROMIUM_BIN=/ruta/a/chromium npm test`.
 La prueba comprueba que nombres, descripciones e imágenes del catálogo no inyecten
 HTML o código, y que añadir y quitar productos conserve los totales del carrito.
