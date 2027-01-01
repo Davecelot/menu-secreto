@@ -21,7 +21,7 @@ Esta página está construida para las cátedras de Desarrollo II y Programació
 ## Pruebas de seguridad
 
 La página sigue siendo estática; Node solo se utiliza para las pruebas de navegador.
-Con Node 24.22.1 o superior:
+Con Node 24.24.0 o superior:
 
 ```bash
 npm ci
